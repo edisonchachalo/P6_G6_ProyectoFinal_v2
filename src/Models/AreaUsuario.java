@@ -1,8 +1,8 @@
-package Models;
+    package Models;
 
-public enum AreaUsuario {
-    VENTAS,
-    CONTABILIDAD,
-    ADMINISTRACION,
-    MARKETING
-}
+    public enum AreaUsuario {
+        VENTAS,
+        CONTABILIDAD,
+        ADMINISTRACION,
+        MARKETING
+    }
